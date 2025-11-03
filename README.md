@@ -7,6 +7,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org)
 [![Puppeteer](https://img.shields.io/badge/Puppeteer-Latest-orange.svg)](https://pptr.dev)
 
+<a href="https://glama.ai/mcp/servers/@seabassgonzalez/mcp-browser-screenshot">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@seabassgonzalez/mcp-browser-screenshot/badge" alt="Browser Screenshot Server MCP server" />
+</a>
+
 ## 🎯 Executive Summary
 
 A production-ready Model Context Protocol (MCP) server that transforms AI assistants into powerful browser automation agents. Built with TypeScript and Puppeteer, this solution enables enterprise-grade web testing, monitoring, and analysis capabilities through a simple, scalable API.
